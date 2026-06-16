@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Flor 1",
+    "desc": "Uma opção encantadora e elegante, perfeita para momentos especiais.",
+    "value": 100.00,
+    "image": "/img_1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Flor 2",
+    "desc": "Traz cor e excelente energia para harmonizar qualquer ambiente.",
+    "value": 30.00,
+    "image": "/img_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Flor 3",
+    "desc": "Exótica e sofisticada, ideal para quem busca exclusividade.",
+    "value": 300.00,
+    "image": "/img_3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Flor 4",
+    "desc": "Delicada e clássica, com uma presença suave e marcante.",
+    "value": 45.00,
+    "image": "/img_4.png"
+  },
+  {
+    "id": 5,
+    "name": "Flor 5",
+    "desc": "Moderna e atraente, excelente escolha para decorações contemporâneas.",
+    "value": 80.00,
+    "image": "/img_5.png"
+  },
+  {
+    "id": 6,
+    "name": "Flor 6",
+    "desc": "Volumosa e com tonalidades únicas que chamam a atenção de todos.",
+    "value": 65.00,
+    "image": "/img_6.png"
+  }
+]
